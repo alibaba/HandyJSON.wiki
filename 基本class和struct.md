@@ -1,6 +1,6 @@
 ## 支持class
 
-要支持从JSON串反序列化，Model定义时要声明服从`HandyJSON`协议。确实是一个协议，而不是继承自`NSObject`。
+要支持从JSON串反序列化，Model定义时要声明服从`HandyJSON`协议。
 
 服从`HandyJSON`协议，需要实现一个空的`init`方法。
 
