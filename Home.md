@@ -1,12 +1,12 @@
-Welcome to the HandyJSON wiki!
+欢迎使用HandyJSON！
 
-## What's HandyJSON?
+## HandyJSON介绍
 
-HandyJSON is a framework written in Swift which to make converting model objects( **pure classes/structs** ) to and from JSON easy on iOS.
+`HandyJSON`是一个用于Swift语言中的JSON序列化/反序列化库。
 
-Compared with others, the most significant feature of HandyJSON is that it does not require the objects inherit from NSObject( **not using KVC but reflection** ), neither implements a 'mapping' function( **writing value to memory directly to achieve property assignment** ).
+与其他流行的Swift JSON库相比，`HandyJSON`的特点是，它支持纯swift类，使用简单。它反序列化时(**把JSON转换为Model**)不要求Model从NSObject继承(**因为它不是基于KVC机制**)，也不要求你为Model定义一个Mapping函数。只要你定义好Model类，声明它服从`HandyJSON`协议，HandyJSON就能自行以各个属性的属性名为Key，从JSON串中解析值。
 
-HandyJSON is totally depend on the memory layout rules inferred from Swift runtime code. We are watching it and will follow every bit if it change.
+HandyJSON目前依赖于`Swift Runtime`源码中规定的内存规则，任何变动我们将随时跟进。
 
 ## 交流群
 
@@ -14,9 +14,9 @@ HandyJSON is totally depend on the memory layout rules inferred from Swift runti
 
 ![交流群](https://github.com/alibaba/HandyJSON/blob/dev_xyc/qq_group.png)
 
-## Sample Code
+## 简单示例
 
-### Deserialization
+### 反序列化
 
 ```swift
 class BasicTypes: HandyJSON {
@@ -35,10 +35,9 @@ if let object = BasicTypes.deserialize(from: jsonString) {
 }
 ```
 
-### Serialization
+### 序列化
 
 ```swift
-
 let object = BasicTypes()
 object.int = 1
 object.doubleOptional = 1.1
