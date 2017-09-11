@@ -7,7 +7,7 @@
 
 * [基本class和struct](https://github.com/alibaba/HandyJSON/wiki/%E5%9F%BA%E6%9C%ACclass%E5%92%8Cstruct)
 * [枚举类型](https://github.com/alibaba/HandyJSON/wiki/%E6%9E%9A%E4%B8%BE%E7%B1%BB%E5%9E%8B)
-* [集合]()
+* [可选、必选、集合类型](https://github.com/alibaba/HandyJSON/wiki/%E5%8F%AF%E9%80%89%E3%80%81%E5%BF%85%E9%80%89%E3%80%81%E9%9B%86%E5%90%88%E7%B1%BB%E5%9E%8B)
 * [自定义映射规则]()
 * [映射器]()
 
