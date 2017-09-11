@@ -12,7 +12,7 @@ HandyJSON is totally depend on the memory layout rules inferred from Swift runti
 
 群号: 581331250
 
-![交流群](qq_group.png)
+![交流群](HandyJSON/qq_group.png)
 
 ## Sample Code
 
