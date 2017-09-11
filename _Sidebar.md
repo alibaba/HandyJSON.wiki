@@ -5,7 +5,8 @@
 
 # 反序列化
 
-* [基本class和struct]()
+* [基本class和struct](https://github.com/alibaba/HandyJSON/wiki/%E5%9F%BA%E6%9C%ACclass%E5%92%8Cstruct)
+* [枚举类型]()
 * [集合]()
 * [自定义映射规则]()
 * [映射器]()
