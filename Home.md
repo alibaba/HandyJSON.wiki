@@ -8,12 +8,6 @@
 
 HandyJSON目前依赖于`Swift Runtime`源码中规定的内存规则，任何变动我们将随时跟进。
 
-## 交流群
-
-群号: 581331250
-
-![交流群](https://github.com/alibaba/HandyJSON/blob/dev_xyc/qq_group.png)
-
 ## 简单示例
 
 ### 反序列化
@@ -47,3 +41,9 @@ print(object.toJSON()!) // serialize to dictionary
 print(object.toJSONString()!) // serialize to JSON string
 print(object.toJSONString(prettyPrint: true)!) // serialize to pretty JSON string
 ```
+
+## 交流群
+
+群号: 581331250
+
+![交流群](https://github.com/alibaba/HandyJSON/blob/dev_xyc/qq_group.png)
