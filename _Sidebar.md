@@ -15,3 +15,7 @@
 * [映射器](https://github.com/alibaba/HandyJSON/wiki/%E6%98%A0%E5%B0%84%E5%99%A8)
 
 # 序列化
+
+# 其他
+
+* [常见问题](https://github.com/alibaba/HandyJSON/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
